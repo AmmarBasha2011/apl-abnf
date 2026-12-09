@@ -3,7 +3,7 @@
  "package": "abnf",
  "version": "1.0.0",
  "title": "مكتبة abnf للغة APL",
- "description": "مكتبة abnf للغة APL. كلمات عربية للغة APL تلف حزمة abnf.",
+ "description": "تحليل قواعد ABNF بأسماء عربية، مع قواعد جاهزة من RFC 2616 و3339 و3629 و3986.",
  "entry": "abnf_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
